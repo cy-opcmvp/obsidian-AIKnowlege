@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "5c46d252192e803a",
+    "type": "split",
+    "children": [
+      {
+        "id": "9710191cc9a05f20",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7558b9809853b954",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🎯 AI.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "🎯 AI"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4d0a58fe374ca999",
+    "type": "split",
+    "children": [
+      {
+        "id": "e9f1c658e7e6aa51",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d8628aebfb354a8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "1db68c18c68ebb29",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "4ab28aea04881a29",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 243.5
+  },
+  "right": {
+    "id": "4c71df91d2655504",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce62e9854408ecb3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fd5faa78015f7c48",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "🎯 AI.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "🎯 AI 的反向链接列表"
+            }
+          },
+          {
+            "id": "0bb78e57482aa96a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "经典书籍.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "经典书籍 的出链列表"
+            }
+          },
+          {
+            "id": "180d24c211f8f7ec",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "6894fc73e5014a8d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "30fd28ab233f887d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "经典书籍.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "经典书籍 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false
+    }
+  },
+  "active": "7558b9809853b954",
+  "lastOpenFiles": [
+    "💻 编程基础层.md",
+    "🎯 AI.md",
+    "🏗️ 工程实践层.md",
+    "MLOps.md",
+    "元学习.md",
+    "🎓 专题深化层.md",
+    "因果推断.md",
+    "图神经网络.md",
+    "AI安全.md",
+    "💼 职业发展.md",
+    "AI产品.md",
+    "研究科学家.md",
+    "ML工程师.md",
+    "算法工程师.md",
+    "模型压缩.md",
+    "模型部署.md",
+    "模型训练.md",
+    "AI对齐.md",
+    "🔬 前沿研究层.md",
+    "AI Agent.md",
+    "高效微调.md",
+    "大模型技术.md",
+    "🌟 实践项目.md",
+    "竞赛实战.md",
+    "高级项目.md",
+    "中级项目.md",
+    "工程实践层",
+    "未命名.base",
+    "未命名 1.base",
+    "未命名.canvas",
+    "未命名 2.canvas",
+    "未命名 1.canvas"
+  ]
+}
